@@ -1,4 +1,4 @@
-![stereo](/uploads/10065e2ac67bd146c6f81361896910ef/stereo.png)
+[[images/stereo.png]]
 
 Macro to compute stereo information from the parametrized images produced by Chimp with the -staroutput option ("*\_I.root" files) and the DirLUT.
 
