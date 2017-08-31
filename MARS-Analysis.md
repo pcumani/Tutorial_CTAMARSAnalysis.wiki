@@ -1,4 +1,4 @@
-![mars5](/uploads/bcd8dc2d4117e9a14e5afdd1ae550c15/mars5.png)
+[[images/mars5.png]]
 **Fig. 1** MARS analysis workflow. The initial simulation dataset is subdivided into several subsamples, that are used as input for the different steps of the workflow. Each colored box represent a step of the workflow, running one or two applications sequentially, on a given dataset. White boxes represent the output of the training steps. ("The Cherenkov Telescope Array production system for Monte Carlo simulations and analysis", L. Arrabito et al., CHEP 2016 proceeding)
 
 <br /> 
@@ -35,7 +35,7 @@ This telescope type id has not to be confused to the number associated to each s
 
 For example:
 
-![Layout_3HB89-TS-BB2L-ND](/uploads/c70e7a8ea1a60a03fd13f2da431232e5/Layout_3HB89-TS-BB2L-ND.png)
+[[images/Layout_3HB89-TS-BB2L-ND.png]]
 
 In this image the different color refer to the telescope type:
 * Type 0 (LSTs): black
