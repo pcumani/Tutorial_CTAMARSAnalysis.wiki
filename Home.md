@@ -3,8 +3,8 @@ For more information on the CTA analysis you can also check [Tarek Hassan's thes
 
 1.  **[Installation](installation)**
    * [Retrieving the code](Retrieve-the-code)
-   * [Install Corsika/sim_telarray](Install-Corsika/sim_telarray)
-   * [Install ROOT/MARS](Install-root/mars)
+   * [Install Corsika/sim_telarray](Install-Corsika-and-sim_telarray)
+   * [Install ROOT/MARS](Install-root-and-mars)
    * [Install CHIMP](Install-Chimp)
 2. **[CORSIKA](CORSIKA)**
 3. **[sim_telarray](sim_telarray)**
