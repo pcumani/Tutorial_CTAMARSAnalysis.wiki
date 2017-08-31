@@ -6,7 +6,7 @@ It is meant to be used **ONLY** for on-axis sensitivity calculation.
 
 It can be called like this:
 
-    root.exe -l -b -q "$MARSSYS/macros/CTAsensi.C+(5, \"array\", \"Version\")"
+    root.exe -l -b -q "$MARSSYS/macros/CTAsensi2017.C+(5, \"array\", \"Version\")"
 
 where the arguments are:
 1. Time: Number of hours for which the flux sensitivity should be calculated
