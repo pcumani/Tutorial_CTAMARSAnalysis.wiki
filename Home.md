@@ -1,4 +1,4 @@
-Welcome to the Tutorial_CTAMARSAnalysis wiki!
+![cta_concepttutorial](/uploads/bc36349cb78608e3ad53cae767af33e0/cta_concepttutorial.jpg)
 For more information on the CTA analysis you can also check [Tarek Hassan's thesis](http://www.gae.ucm.es/~thassan/THassan_Thesis.pdf)
 
 1.  **[Installation]()**
